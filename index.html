@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Halaman Lucu Amalia</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Poppins", Arial, sans-serif;
+      background: linear-gradient(135deg, #ffe4ec, #fff8e7);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 0 20px;
+      animation: fadeIn 1.2s ease;
+    }
+
+    h1 {
+      color: #ff6f91;
+      font-size: 2.8rem;
+      font-weight: 700;
+      text-shadow: 2px 2px 0 white;
+    }
+
+    .card {
+      background: white;
+      width: 85%;
+      max-width: 600px;
+      padding: 25px;
+      border-radius: 25px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+      text-align: center;
+      animation: slideUp 1s ease;
+    }
+
+    p {
+      font-size: 1.2rem;
+      color: #555;
+      margin-bottom: 20px;
+    }
+
+    .emoji {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    button {
+      padding: 12px 25px;
+      font-size: 1rem;
+      border: none;
+      border-radius: 15px;
+      background: #ff8fab;
+      color: white;
+      cursor: pointer;
+      font-weight: 600;
+      transition: 0.25s;
+    }
+
+    button:hover {
+      background: #ff6f91;
+      transform: scale(1.07);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-15px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>🌸 Halaman Praktikum Amalia 🌸</h1>
+  </header>
+
+  <div class="card">
+    <div class="emoji">🐰✨</div>
+    <p>Hai! Ini halaman web lucu pertama akuu.  
+       seemangat truusss 💖</p>
+
+    <button onclick="alert('fighting! 😳✨')">
+      Klik Aku ✨
+    </button>
+  </div>
+
+</body>
+</html>
